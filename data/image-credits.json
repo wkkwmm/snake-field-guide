@@ -1,0 +1,206 @@
+{
+  "stejnegeri": {
+    "path": "assets/img/species/stejnegeri.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Austin 0201",
+    "source": "https://www.inaturalist.org/observations/9506253"
+  },
+  "yunnanensis": {
+    "path": "assets/img/species/yunnanensis.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Ian Dugdale",
+    "source": "https://www.inaturalist.org/observations/313451482"
+  },
+  "albolabris": {
+    "path": "assets/img/species/albolabris.jpg",
+    "license": "CC BY",
+    "attribution": "(c) sucker69420",
+    "source": "https://www.inaturalist.org/observations/338290700"
+  },
+  "mucrosquamatus": {
+    "path": "assets/img/species/mucrosquamatus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Jay Paroline",
+    "source": "https://www.inaturalist.org/observations/325814121"
+  },
+  "jerdonii": {
+    "path": "assets/img/species/jerdonii.jpg",
+    "license": "CC BY",
+    "attribution": "(c) joho tayu",
+    "source": "https://www.inaturalist.org/observations/205076835"
+  },
+  "hannah": {
+    "path": "assets/img/species/hannah.jpg",
+    "license": "CC0",
+    "attribution": "Public domain",
+    "source": "https://www.inaturalist.org/observations/409096686"
+  },
+  "multicinctus": {
+    "path": "assets/img/species/multicinctus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Yung-Lun Lin",
+    "source": "https://www.inaturalist.org/observations/390793049"
+  },
+  "fasciatus": {
+    "path": "assets/img/species/fasciatus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Kai Squires",
+    "source": "https://www.inaturalist.org/observations/338141331"
+  },
+  "atra": {
+    "path": "assets/img/species/atra.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Ioannis Magouras",
+    "source": "https://www.inaturalist.org/observations/193039625"
+  },
+  "major": {
+    "path": "assets/img/species/major.jpg",
+    "license": "CC BY",
+    "attribution": "(c) portioid",
+    "source": "https://www.inaturalist.org/observations/13547972"
+  },
+  "prasinum": {
+    "path": "assets/img/species/prasinum.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Brodie Cass Talbott",
+    "source": "https://www.inaturalist.org/observations/183092158"
+  },
+  "carinata": {
+    "path": "assets/img/species/carinata.jpg",
+    "license": "CC0",
+    "attribution": "Public domain",
+    "source": "https://www.inaturalist.org/observations/146017875"
+  },
+  "taeniura": {
+    "path": "assets/img/species/taeniura.jpg",
+    "license": "CC BY-SA",
+    "attribution": "(c) B. P. White",
+    "source": "https://www.inaturalist.org/observations/61370802"
+  },
+  "dhumnades": {
+    "path": "assets/img/species/dhumnades.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Yung-Lun Lin",
+    "source": "https://www.inaturalist.org/observations/197523953"
+  },
+  "rufozonatus": {
+    "path": "assets/img/species/rufozonatus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Jay Paroline",
+    "source": "https://www.inaturalist.org/observations/363307404"
+  },
+  "piscator": {
+    "path": "assets/img/species/piscator.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Ian Dugdale",
+    "source": "https://www.inaturalist.org/observations/301530847"
+  },
+  "brevicaudus": {
+    "path": "assets/img/species/brevicaudus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/1198467"
+  },
+  "intermedius": {
+    "path": "assets/img/species/intermedius.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/37778872"
+  },
+  "acutus": {
+    "path": "assets/img/species/acutus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Cheng-Te Hsu, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/170586161"
+  },
+  "kaouthia": {
+    "path": "assets/img/species/kaouthia.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Ramit Singal, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/261439115"
+  },
+  "macclellandi": {
+    "path": "assets/img/species/macclellandi.jpg",
+    "license": "CC0",
+    "attribution": "no rights reserved",
+    "source": "https://www.inaturalist.org/observations/408579606"
+  },
+  "tigrinus": {
+    "path": "assets/img/species/tigrinus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) rachelandjun, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/83478080"
+  },
+  "subminiatus": {
+    "path": "assets/img/species/subminiatus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Fathurrahman Sidiq, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/101105586"
+  },
+  "mandarinus": {
+    "path": "assets/img/species/mandarinus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Licheng Shih, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/228963871"
+  },
+  "radiatus": {
+    "path": "assets/img/species/radiatus.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Ioannis Magouras, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/145599378"
+  },
+  "korros": {
+    "path": "assets/img/species/korros.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Utain Pummarin, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/118889045"
+  },
+  "mucosa": {
+    "path": "assets/img/species/mucosa.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/291376651"
+  },
+  "stolatum": {
+    "path": "assets/img/species/stolatum.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/320657343"
+  },
+  "chinensis": {
+    "path": "assets/img/species/chinensis.jpg",
+    "license": "CC0",
+    "attribution": "no rights reserved",
+    "source": "https://www.inaturalist.org/observations/370836738"
+  },
+  "dione": {
+    "path": "assets/img/species/dione.jpg",
+    "license": "CC BY-SA",
+    "attribution": "(c) Zinogre, some rights reserved (CC BY-SA)",
+    "source": "https://www.inaturalist.org/observations/140744748"
+  },
+  "schrenckii": {
+    "path": "assets/img/species/schrenckii.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/2510899"
+  },
+  "sibynophis": {
+    "path": "assets/img/species/sibynophis.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/4639356"
+  },
+  "flavozonatus": {
+    "path": "assets/img/species/flavozonatus.jpg",
+    "license": "CC0",
+    "attribution": "no rights reserved",
+    "source": "https://www.inaturalist.org/observations/408922128"
+  },
+  "ruhstrati": {
+    "path": "assets/img/species/ruhstrati.jpg",
+    "license": "CC BY",
+    "attribution": "(c) Teddy Gilbert, some rights reserved (CC BY)",
+    "source": "https://www.inaturalist.org/observations/376427094"
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "key": "brevicaudus",
+    "name_cn": "短尾蝮",
+    "scientific_name": "Gloydius brevicaudus",
+    "taxon_id": 101504,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/brevicaudus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 1513700,
+        "observation_url": "https://www.inaturalist.org/observations/1198467",
+        "place": "Yesan, KR-GN, KR",
+        "date": "2014-09-27"
+      },
+      {
+        "local": "assets/img/added-candidates/brevicaudus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) mister_bumble, some rights reserved (CC BY)",
+        "photo_id": 140809083,
+        "observation_url": "https://www.inaturalist.org/observations/85568345",
+        "place": "Hangang (Riv.) Bicycle Path, Gyeonggi-do, KR",
+        "date": "2021-07-04"
+      },
+      {
+        "local": "assets/img/added-candidates/brevicaudus-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 2870012,
+        "observation_url": "https://www.inaturalist.org/observations/2572483",
+        "place": "Seosan, KR-GN, KR",
+        "date": "2011-05-17"
+      }
+    ]
+  },
+  {
+    "key": "intermedius",
+    "name_cn": "中介蝮",
+    "scientific_name": "Gloydius intermedius",
+    "taxon_id": 101505,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/intermedius-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 9083154,
+        "observation_url": "https://www.inaturalist.org/observations/7072747",
+        "place": "Wolchulsan, Yeongam, KR-CN, KR",
+        "date": "2017-07-15"
+      },
+      {
+        "local": "assets/img/added-candidates/intermedius-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+        "photo_id": 349749053,
+        "observation_url": "https://www.inaturalist.org/observations/198436012",
+        "place": "г. Владивосток, Приморский край, Россия",
+        "date": "2023-05-25"
+      },
+      {
+        "local": "assets/img/added-candidates/intermedius-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
+        "photo_id": 59960456,
+        "observation_url": "https://www.inaturalist.org/observations/37778872",
+        "place": "Russia, Primorsky Krai, Ol'khovaya Mountain",
+        "date": "2019-07-03"
+      }
+    ]
+  },
+  {
+    "key": "acutus",
+    "name_cn": "尖吻蝮",
+    "scientific_name": "Deinagkistrodon acutus",
+    "taxon_id": 30685,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/acutus-1.jpg",
+        "license": "CC BY-SA",
+        "attribution": "(c) 尹若宇, some rights reserved (CC BY-SA)",
+        "photo_id": 73719858,
+        "observation_url": "https://www.inaturalist.org/observations/46478709",
+        "place": "台灣花蓮縣",
+        "date": "2020-05-14"
+      },
+      {
+        "local": "assets/img/added-candidates/acutus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Cheng-Te Hsu, some rights reserved (CC BY)",
+        "photo_id": 295892035,
+        "observation_url": "https://www.inaturalist.org/observations/170586161",
+        "place": "979台灣花蓮縣萬榮鄉萬榮村",
+        "date": "2023-07-01"
+      },
+      {
+        "local": "assets/img/added-candidates/acutus-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) camellia_l, some rights reserved (CC BY)",
+        "photo_id": 583279193,
+        "observation_url": "https://www.inaturalist.org/observations/322433736",
+        "place": "Longwang Mountain, Lin'An, Hangzhou, China, 311399",
+        "date": "2025-06-26"
+      }
+    ]
+  },
+  {
+    "key": "kaouthia",
+    "name_cn": "孟加拉眼镜蛇",
+    "scientific_name": "Naja kaouthia",
+    "taxon_id": 106447,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/kaouthia-1.jpg",
+        "license": "CC BY-SA",
+        "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA)",
+        "photo_id": 267611643,
+        "observation_url": "https://www.inaturalist.org/observations/154855383",
+        "place": "9 Rama II Soi 46",
+        "date": "2023-04-14"
+      },
+      {
+        "local": "assets/img/added-candidates/kaouthia-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Ramit Singal, some rights reserved (CC BY)",
+        "photo_id": 469688082,
+        "observation_url": "https://www.inaturalist.org/observations/261439115",
+        "place": "Potasali 784102",
+        "date": "2014-10-29"
+      },
+      {
+        "local": "assets/img/added-candidates/kaouthia-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "photo_id": 442195191,
+        "observation_url": "https://www.inaturalist.org/observations/247573238",
+        "place": "Khlong Hat, Khlong Hat District, Sa Kaeo, Thailand",
+        "date": "2024-10-02"
+      }
+    ]
+  },
+  {
+    "key": "macclellandi",
+    "name_cn": "中华珊瑚蛇",
+    "scientific_name": "Sinomicrurus macclellandi",
+    "taxon_id": 30419,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/macclellandi-1.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 751078873,
+        "observation_url": "https://www.inaturalist.org/observations/408579606",
+        "place": "West Kameng, IN-AR, IN",
+        "date": "2026-08-08"
+      },
+      {
+        "local": "assets/img/added-candidates/macclellandi-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) chintan sheth, some rights reserved (CC BY)",
+        "photo_id": 681435229,
+        "observation_url": "https://www.inaturalist.org/observations/372893534",
+        "place": "Talo Budhi Road, Lower Subansiri, Arunachal Pradesh, IN",
+        "date": "2026-06-16"
+      },
+      {
+        "local": "assets/img/added-candidates/macclellandi-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+        "photo_id": 741499930,
+        "observation_url": "https://www.inaturalist.org/observations/403793724",
+        "place": "4HQJ+RRC, Sillery Gaon, Paiengaon Forest, West Bengal 734315, India",
+        "date": "2026-09-27"
+      }
+    ]
+  },
+  {
+    "key": "tigrinus",
+    "name_cn": "虎斑颈槽蛇",
+    "scientific_name": "Rhabdophis tigrinus",
+    "taxon_id": 28829,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/tigrinus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+        "photo_id": 101884115,
+        "observation_url": "https://www.inaturalist.org/observations/63480601",
+        "place": "Hachiōji, JP-TK, JP",
+        "date": "2020-10-25"
+      },
+      {
+        "local": "assets/img/added-candidates/tigrinus-2.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 217767675,
+        "observation_url": "https://www.inaturalist.org/observations/128217356",
+        "place": "県道40号, 米原市, 滋賀県, JP",
+        "date": "2021-08-15"
+      },
+      {
+        "local": "assets/img/added-candidates/tigrinus-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) rachelandjun, some rights reserved (CC BY)",
+        "photo_id": 137108339,
+        "observation_url": "https://www.inaturalist.org/observations/83478080",
+        "place": "野河内渓谷",
+        "date": "2021-06-07"
+      }
+    ]
+  },
+  {
+    "key": "subminiatus",
+    "name_cn": "红脖颈槽蛇",
+    "scientific_name": "Rhabdophis subminiatus",
+    "taxon_id": 28827,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/subminiatus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Fathurrahman Sidiq, some rights reserved (CC BY)",
+        "photo_id": 168812479,
+        "observation_url": "https://www.inaturalist.org/observations/101105586",
+        "place": "dusun kaloran selogiri",
+        "date": "2021-11-13"
+      },
+      {
+        "local": "assets/img/added-candidates/subminiatus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+        "photo_id": 78415990,
+        "observation_url": "https://www.inaturalist.org/observations/49395989",
+        "place": "Jl. Rancabentang No.56-58, Ciumbuleuit, Kec. Cidadap, Kota Bandung, Jawa Barat 40142, Indonesia",
+        "date": "2017-04-22"
+      },
+      {
+        "local": "assets/img/added-candidates/subminiatus-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Dr. Guido Bohne, some rights reserved (CC BY)",
+        "photo_id": 711395207,
+        "observation_url": "https://www.inaturalist.org/observations/388425177",
+        "place": "Indonesia",
+        "date": "2009-02-12"
+      }
+    ]
+  },
+  {
+    "key": "mandarinus",
+    "name_cn": "玉斑锦蛇",
+    "scientific_name": "Euprepiophis mandarinus",
+    "taxon_id": 30254,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/mandarinus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Licheng Shih, some rights reserved (CC BY)",
+        "photo_id": 406378304,
+        "observation_url": "https://www.inaturalist.org/observations/228963871",
+        "place": "272台灣宜蘭縣南澳鄉台灣山毛櫸國家步道",
+        "date": "2024-07-09"
+      },
+      {
+        "local": "assets/img/added-candidates/mandarinus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Haocong_Cat, some rights reserved (CC BY)",
+        "photo_id": 770289116,
+        "observation_url": "https://www.inaturalist.org/observations/418115721",
+        "place": "中国广西壮族自治区来宾市金秀瑶族自治县",
+        "date": "2026-10-03"
+      },
+      {
+        "local": "assets/img/added-candidates/mandarinus-3.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 751695643,
+        "observation_url": "https://www.inaturalist.org/observations/408886006",
+        "place": "Qiandongnan Miao and Dong, CN-GZ, CN",
+        "date": "2026-09-08"
+      }
+    ]
+  },
+  {
+    "key": "radiatus",
+    "name_cn": "三索锦蛇",
+    "scientific_name": "Coelognathus radiatus",
+    "taxon_id": 30235,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/radiatus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Ioannis Magouras, some rights reserved (CC BY)",
+        "photo_id": 250125020,
+        "observation_url": "https://www.inaturalist.org/observations/145599378",
+        "place": "Mu Si, Pak Chong District, Nakhon Ratchasima 30130, Thailand",
+        "date": "2022-09-06"
+      },
+      {
+        "local": "assets/img/added-candidates/radiatus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Noah Kirkland, some rights reserved (CC BY)",
+        "photo_id": 352980196,
+        "observation_url": "https://www.inaturalist.org/observations/200102724",
+        "place": "Bang Sare, Sattahip District, Chon Buri, Thailand",
+        "date": "2024-02-22"
+      },
+      {
+        "local": "assets/img/added-candidates/radiatus-3.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 57003410,
+        "observation_url": "https://www.inaturalist.org/observations/36089705",
+        "place": "19.558979, 114.848495, , , ",
+        "date": "2019-11-26"
+      }
+    ]
+  },
+  {
+    "key": "korros",
+    "name_cn": "灰鼠蛇",
+    "scientific_name": "Ptyas korros",
+    "taxon_id": 28870,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/korros-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) sucker69420, some rights reserved (CC BY)",
+        "photo_id": 614684208,
+        "observation_url": "https://www.inaturalist.org/observations/338053777",
+        "place": "Vietnam",
+        "date": "2026-01-24"
+      },
+      {
+        "local": "assets/img/added-candidates/korros-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Utain Pummarin, some rights reserved (CC BY)",
+        "photo_id": 200923819,
+        "observation_url": "https://www.inaturalist.org/observations/118889045",
+        "place": "Saraburi, TH",
+        "date": "2022-05-27"
+      },
+      {
+        "local": "assets/img/added-candidates/korros-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) luluchouette, some rights reserved (CC BY)",
+        "photo_id": 177313446,
+        "observation_url": "https://www.inaturalist.org/observations/105650527",
+        "place": "Thailand",
+        "date": "2021-12-27"
+      }
+    ]
+  },
+  {
+    "key": "mucosa",
+    "name_cn": "滑鼠蛇",
+    "scientific_name": "Ptyas mucosa",
+    "taxon_id": 28868,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/mucosa-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+        "photo_id": 524246878,
+        "observation_url": "https://www.inaturalist.org/observations/291376651",
+        "place": "India, Kerala, Wayanad District, Thirunelly village environs, the right bank of a small reservoir on the Kalindi River 0.5 km upstream of Nettara Bridge ",
+        "date": "2025-05-22"
+      },
+      {
+        "local": "assets/img/added-candidates/mucosa-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Name, some rights reserved (CC BY)",
+        "photo_id": 223281461,
+        "observation_url": "https://www.inaturalist.org/observations/131224883",
+        "place": "Kullu, IN-HP, IN",
+        "date": "2022-08-17"
+      },
+      {
+        "local": "assets/img/added-candidates/mucosa-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+        "photo_id": 374811040,
+        "observation_url": "https://www.inaturalist.org/observations/212098553",
+        "place": "Madeenaguda Cheruvu, Vishali Nagar, Chanda Nagar, Hyderabad, Telangana 500084",
+        "date": "2024-04-29"
+      }
+    ]
+  },
+  {
+    "key": "stolatum",
+    "name_cn": "草腹链蛇",
+    "scientific_name": "Amphiesma stolatum",
+    "taxon_id": 29832,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/stolatum-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
+        "photo_id": 139018957,
+        "observation_url": "https://www.inaturalist.org/observations/84575678",
+        "place": "Kambipura, Karnataka 560060, India",
+        "date": "2021-06-07"
+      },
+      {
+        "local": "assets/img/added-candidates/stolatum-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+        "photo_id": 579700399,
+        "observation_url": "https://www.inaturalist.org/observations/320657343",
+        "place": "Deolo, Kalimpong, West Bengal, India",
+        "date": "2025-09-29"
+      },
+      {
+        "local": "assets/img/added-candidates/stolatum-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Viral joshi, some rights reserved (CC BY)",
+        "photo_id": 177685815,
+        "observation_url": "https://www.inaturalist.org/observations/105844693",
+        "place": "Nagavaram Vaddipalli, Andhra Pradesh, India",
+        "date": "2022-01-22"
+      }
+    ]
+  },
+  {
+    "key": "chinensis",
+    "name_cn": "中国水蛇",
+    "scientific_name": "Myrrophis chinensis",
+    "taxon_id": 318724,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/chinensis-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) 李宜龍, some rights reserved (CC BY)",
+        "photo_id": 517682983,
+        "observation_url": "https://www.inaturalist.org/observations/287895010",
+        "place": "Taiwan",
+        "date": "2025-06-08"
+      },
+      {
+        "local": "assets/img/added-candidates/chinensis-2.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 677506644,
+        "observation_url": "https://www.inaturalist.org/observations/370836367",
+        "place": null,
+        "date": "2024-04-11"
+      },
+      {
+        "local": "assets/img/added-candidates/chinensis-3.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 677507357,
+        "observation_url": "https://www.inaturalist.org/observations/370836738",
+        "place": null,
+        "date": "2024-04-11"
+      }
+    ]
+  },
+  {
+    "key": "dione",
+    "name_cn": "白条锦蛇",
+    "scientific_name": "Elaphe dione",
+    "taxon_id": 30282,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/dione-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 2443948,
+        "observation_url": "https://www.inaturalist.org/observations/2007788",
+        "place": "Yangpyeong, KR-KG, KR",
+        "date": "2008-10-03"
+      },
+      {
+        "local": "assets/img/added-candidates/dione-2.jpg",
+        "license": "CC BY-SA",
+        "attribution": "(c) Zinogre, some rights reserved (CC BY-SA)",
+        "photo_id": 240963401,
+        "observation_url": "https://www.inaturalist.org/observations/140744748",
+        "place": "Zhengzhou, Henan, China",
+        "date": "2022-10-27"
+      },
+      {
+        "local": "assets/img/added-candidates/dione-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 2500021,
+        "observation_url": "https://www.inaturalist.org/observations/2089269",
+        "place": "Chungju, KR-GB, KR",
+        "date": "2015-10-09"
+      }
+    ]
+  },
+  {
+    "key": "schrenckii",
+    "name_cn": "棕黑锦蛇",
+    "scientific_name": "Elaphe schrenckii",
+    "taxon_id": 30231,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/schrenckii-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Repina Tatyana, some rights reserved (CC BY)",
+        "photo_id": 44794920,
+        "observation_url": "https://www.inaturalist.org/observations/28724084",
+        "place": "Горно-Таежное, Приморский край, Россия, 692533",
+        "date": "2007-05-07"
+      },
+      {
+        "local": "assets/img/added-candidates/schrenckii-2.jpg",
+        "license": "CC BY-SA",
+        "attribution": "(c) alexey_tat, some rights reserved (CC BY-SA)",
+        "photo_id": 57492648,
+        "observation_url": "https://www.inaturalist.org/observations/36374479",
+        "place": "Находка, Приморский край, Россия",
+        "date": "2006-08-10"
+      },
+      {
+        "local": "assets/img/added-candidates/schrenckii-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 2821771,
+        "observation_url": "https://www.inaturalist.org/observations/2510899",
+        "place": "Ongjin, KR-IN, KR",
+        "date": "2010-08-13"
+      }
+    ]
+  },
+  {
+    "key": "sibynophis",
+    "name_cn": "黑头剑蛇",
+    "scientific_name": "Sibynophis chinensis",
+    "taxon_id": 28672,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/sibynophis-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 5615450,
+        "observation_url": "https://www.inaturalist.org/observations/4639343",
+        "place": "South Korea",
+        "date": "2013-07-23"
+      },
+      {
+        "local": "assets/img/added-candidates/sibynophis-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
+        "photo_id": 5615506,
+        "observation_url": "https://www.inaturalist.org/observations/4639356",
+        "place": "South Korea",
+        "date": "2013-07-23"
+      },
+      {
+        "local": "assets/img/added-candidates/sibynophis-3.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 752125678,
+        "observation_url": "https://www.inaturalist.org/observations/408924518",
+        "place": "Zhejiang, CN",
+        "date": "2026-09-13"
+      }
+    ]
+  },
+  {
+    "key": "flavozonatus",
+    "name_cn": "黄链蛇",
+    "scientific_name": "Lycodon flavozonatus",
+    "taxon_id": 539929,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/flavozonatus-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) angryphyco, some rights reserved (CC BY)",
+        "photo_id": 684824269,
+        "observation_url": "https://www.inaturalist.org/observations/374658414",
+        "place": "福建省宁德市寿宁县犀溪镇寿宁县犀溪镇横石玻璃天桥景区(追梦廊入口)",
+        "date": "2021-07-31"
+      },
+      {
+        "local": "assets/img/added-candidates/flavozonatus-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) angryphyco, some rights reserved (CC BY)",
+        "photo_id": 532365430,
+        "observation_url": "https://www.inaturalist.org/observations/295697187",
+        "place": "福建省宁德市寿宁县大安乡944县道",
+        "date": "2025-07-06"
+      },
+      {
+        "local": "assets/img/added-candidates/flavozonatus-3.jpg",
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "photo_id": 752124440,
+        "observation_url": "https://www.inaturalist.org/observations/408922128",
+        "place": "Zhejiang, CN",
+        "date": "2026-09-12"
+      }
+    ]
+  },
+  {
+    "key": "ruhstrati",
+    "name_cn": "黑背白环蛇",
+    "scientific_name": "Lycodon ruhstrati",
+    "taxon_id": 67713,
+    "items": [
+      {
+        "local": "assets/img/added-candidates/ruhstrati-1.jpg",
+        "license": "CC BY",
+        "attribution": "(c) 雲一百香果, some rights reserved (CC BY)",
+        "photo_id": 226122285,
+        "observation_url": "https://www.inaturalist.org/observations/132810855",
+        "place": "台灣屏東縣",
+        "date": "2022-08-22"
+      },
+      {
+        "local": "assets/img/added-candidates/ruhstrati-2.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Teddy Gilbert, some rights reserved (CC BY)",
+        "photo_id": 688253067,
+        "observation_url": "https://www.inaturalist.org/observations/376427094",
+        "place": "Taitung, TW-TA, TW",
+        "date": "2026-06-27"
+      },
+      {
+        "local": "assets/img/added-candidates/ruhstrati-3.jpg",
+        "license": "CC BY",
+        "attribution": "(c) Teddy Gilbert, some rights reserved (CC BY)",
+        "photo_id": 684527723,
+        "observation_url": "https://www.inaturalist.org/observations/374501287",
+        "place": "Taiwan",
+        "date": "2026-06-22"
+      }
+    ]
+  }
+]

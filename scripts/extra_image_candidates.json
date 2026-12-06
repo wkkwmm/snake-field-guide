@@ -1,0 +1,303 @@
+[
+  {
+    "key": "Naja",
+    "cn": "舟山眼镜蛇",
+    "sci": "Naja atra",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Naja-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Yu-Tang, Huang, some rights reserved (CC BY)",
+        "obs": 269084622
+      },
+      {
+        "local": "assets/img/candidates-extra/Naja-2.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 376711659
+      },
+      {
+        "local": "assets/img/candidates-extra/Naja-3.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ioannis Magouras, some rights reserved (CC BY)",
+        "obs": 193039625
+      },
+      {
+        "local": "assets/img/candidates-extra/Naja-4.jpg",
+        "license": "cc-by-sa",
+        "attribution": "(c) 尹若宇, some rights reserved (CC BY-SA)",
+        "obs": 92347264
+      },
+      {
+        "local": "assets/img/candidates-extra/Naja-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Jacob She, some rights reserved (CC BY)",
+        "obs": 323164673
+      },
+      {
+        "local": "assets/img/candidates-extra/Naja-6.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 127075148
+      }
+    ]
+  },
+  {
+    "key": "Bungarus",
+    "cn": "金环蛇",
+    "sci": "Bungarus fasciatus",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Bungarus-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ankur Nandi, some rights reserved (CC BY)",
+        "obs": 317170137
+      },
+      {
+        "local": "assets/img/candidates-extra/Bungarus-2.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ronith Urs, some rights reserved (CC BY)",
+        "obs": 287033934
+      },
+      {
+        "local": "assets/img/candidates-extra/Bungarus-3.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 384239786
+      },
+      {
+        "local": "assets/img/candidates-extra/Bungarus-4.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+        "obs": 235885767
+      },
+      {
+        "local": "assets/img/candidates-extra/Bungarus-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Kai Squires, some rights reserved (CC BY)",
+        "obs": 338141331
+      },
+      {
+        "local": "assets/img/candidates-extra/Bungarus-6.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 358619734
+      }
+    ]
+  },
+  {
+    "key": "Elaphe",
+    "cn": "王锦蛇",
+    "sci": "Elaphe carinata",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Elaphe-1.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 183817898
+      },
+      {
+        "local": "assets/img/candidates-extra/Elaphe-2.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Tatsutomo Chin, some rights reserved (CC BY)",
+        "obs": 45956179
+      },
+      {
+        "local": "assets/img/candidates-extra/Elaphe-3.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Tatsutomo Chin, some rights reserved (CC BY)",
+        "obs": 50266868
+      },
+      {
+        "local": "assets/img/candidates-extra/Elaphe-4.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 146017875
+      },
+      {
+        "local": "assets/img/candidates-extra/Elaphe-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Licheng Shih, some rights reserved (CC BY)",
+        "obs": 371126320
+      },
+      {
+        "local": "assets/img/candidates-extra/Elaphe-6.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Tatsutomo Chin, some rights reserved (CC BY)",
+        "obs": 42303575
+      }
+    ]
+  },
+  {
+    "key": "Orthriophis",
+    "cn": "黑眉锦蛇",
+    "sci": "Elaphe taeniura",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
+        "obs": 136779558
+      },
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-2.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 377715162
+      },
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-3.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "obs": 301466729
+      },
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-4.jpg",
+        "license": "cc-by-sa",
+        "attribution": "(c) B. P. White, some rights reserved (CC BY-SA)",
+        "obs": 61370802
+      },
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-5.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 330464463
+      },
+      {
+        "local": "assets/img/candidates-extra/Orthriophis-6.jpg",
+        "license": "cc-by",
+        "attribution": "(c) 呂一起(Lyu yi-chi), some rights reserved (CC BY)",
+        "obs": 40948367
+      }
+    ]
+  },
+  {
+    "key": "Ptyas",
+    "cn": "乌梢蛇",
+    "sci": "Ptyas dhumnades",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Ptyas-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) 雲一百香果, some rights reserved (CC BY)",
+        "obs": 321384501
+      },
+      {
+        "local": "assets/img/candidates-extra/Ptyas-2.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "obs": 197523953
+      },
+      {
+        "local": "assets/img/candidates-extra/Ptyas-3.jpg",
+        "license": "cc0",
+        "attribution": "no rights reserved",
+        "obs": 289251227
+      },
+      {
+        "local": "assets/img/candidates-extra/Ptyas-4.jpg",
+        "license": "cc-by",
+        "attribution": "(c) John Baur, some rights reserved (CC BY)",
+        "obs": 10687837
+      },
+      {
+        "local": "assets/img/candidates-extra/Ptyas-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
+        "obs": 138233859
+      },
+      {
+        "local": "assets/img/candidates-extra/Ptyas-6.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Cheng-Te Hsu, some rights reserved (CC BY)",
+        "obs": 129379913
+      }
+    ]
+  },
+  {
+    "key": "Lycodon",
+    "cn": "赤链蛇",
+    "sci": "Lycodon rufozonatus",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Lycodon-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "obs": 363307404
+      },
+      {
+        "local": "assets/img/candidates-extra/Lycodon-2.jpg",
+        "license": "cc-by",
+        "attribution": "(c) chiuluan, some rights reserved (CC BY)",
+        "obs": 254812134
+      },
+      {
+        "local": "assets/img/candidates-extra/Lycodon-3.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Moogoo Lee, some rights reserved (CC BY)",
+        "obs": 190176921
+      },
+      {
+        "local": "assets/img/candidates-extra/Lycodon-4.jpg",
+        "license": "cc-by",
+        "attribution": "(c) 林正文, some rights reserved (CC BY)",
+        "obs": 386592610
+      },
+      {
+        "local": "assets/img/candidates-extra/Lycodon-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "obs": 187097874
+      },
+      {
+        "local": "assets/img/candidates-extra/Lycodon-6.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "obs": 193792408
+      }
+    ]
+  },
+  {
+    "key": "Fowlea",
+    "cn": "渔游蛇",
+    "sci": "Fowlea piscator",
+    "items": [
+      {
+        "local": "assets/img/candidates-extra/Fowlea-1.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
+        "obs": 68329460
+      },
+      {
+        "local": "assets/img/candidates-extra/Fowlea-2.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+        "obs": 291378498
+      },
+      {
+        "local": "assets/img/candidates-extra/Fowlea-3.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Teja Yantrapalli, some rights reserved (CC BY)",
+        "obs": 245891141
+      },
+      {
+        "local": "assets/img/candidates-extra/Fowlea-4.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "obs": 301530847
+      },
+      {
+        "local": "assets/img/candidates-extra/Fowlea-5.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+        "obs": 213856440
+      },
+      {
+        "local": "assets/img/candidates-extra/Fowlea-6.jpg",
+        "license": "cc-by",
+        "attribution": "(c) Subhadra Devi, some rights reserved (CC BY)",
+        "obs": 54405783
+      }
+    ]
+  }
+]

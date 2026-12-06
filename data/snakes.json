@@ -1,0 +1,484 @@
+[
+  {
+    "id": "stejnegeri",
+    "name": "福建竹叶青蛇",
+    "aliases": ["竹叶青", "青竹蛇", "焦尾巴"],
+    "scientificName": "Trimeresurus stejnegeri",
+    "risk": "medical",
+    "riskLabel": "医学重要毒蛇",
+    "riskClass": "danger",
+    "venomous": true,
+    "summary": "常见于林地、灌丛与水边的小型绿色蝮蛇，尾尖常偏红。",
+    "description": "身体多为鲜绿色，善于在枝叶间隐蔽。不同个体和光线下颜色差异明显，不能仅凭“绿色”判断。",
+    "regions": ["云南", "福建", "台湾", "浙江", "广东", "广西", "湖南", "江西"],
+    "habitats": ["林地", "水边", "灌丛", "山地"],
+    "colors": ["绿色"],
+    "patterns": ["纯色"],
+    "body": "中等",
+    "size": "约 60～90 厘米",
+    "activeTime": "夜间、晨昏较活跃",
+    "features": ["尾尖偏红", "体侧可能有浅色细线", "头部呈三角形（不可单凭）"],
+    "identify": ["通体以绿色为主，腹部颜色较浅", "尾尖常呈红褐色", "头较大、颈细，但头型并非绝对可靠", "常出现在树枝、灌丛或水边植被附近"],
+    "dangerNote": "具有血循毒。不要尝试捕捉或拨动蛇身；若被咬伤，应尽快就医。",
+    "lookalikes": [
+      {"id": "yunnanensis", "difference": "云南竹叶青蛇分布更偏云南，体侧线条和鳞片细节也可能不同。"},
+      {"id": "albolabris", "difference": "白唇竹叶青常有更明显的浅色唇线和体侧纵纹。"},
+      {"id": "major", "difference": "翠青蛇通常更细长，头部轮廓不如蝮蛇明显。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Trimeresurus&species=stejnegeri"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Trimeresurus%20stejnegeri"}
+    ]
+  },
+  {
+    "id": "yunnanensis",
+    "name": "云南竹叶青蛇",
+    "aliases": ["云南竹叶青", "竹叶青"],
+    "scientificName": "Trimeresurus yunnanensis",
+    "risk": "medical",
+    "riskLabel": "医学重要毒蛇",
+    "riskClass": "danger",
+    "venomous": true,
+    "summary": "云南地区可见的绿色竹叶青类毒蛇，外观与福建竹叶青蛇接近。",
+    "description": "以绿色为主的树栖蝮蛇。地区信息只能提供线索，仍需结合体侧线条、尾部颜色和栖息场景比较。",
+    "regions": ["云南"],
+    "habitats": ["林地", "山地", "灌丛", "水边"],
+    "colors": ["绿色"],
+    "patterns": ["纯色", "纵纹"],
+    "body": "中等",
+    "size": "约 60～90 厘米",
+    "activeTime": "夜间、晨昏较活跃",
+    "features": ["尾尖偏红", "体侧可能有纵线", "头部呈三角形（不可单凭）"],
+    "identify": ["体色以绿色为主", "尾尖常带红褐色", "体侧线条、鳞片起棱程度和头部比例需要与近缘种比较", "云南及周边山地林地是重点观察场景"],
+    "dangerNote": "属于医学重要毒蛇。所有竹叶青类都不要徒手接触，也不要根据单一照片自行排险。",
+    "lookalikes": [
+      {"id": "stejnegeri", "difference": "福建竹叶青蛇与本品外观非常接近，分布和细节特征需要专业资料核对。"},
+      {"id": "albolabris", "difference": "白唇竹叶青的唇侧浅色线通常更显著。"},
+      {"id": "major", "difference": "翠青蛇是非毒蛇，身体更纤细，眼部比例通常更大。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Trimeresurus&species=yunnanensis"},
+      {"label": "中科院成都生物所竹叶青属资料", "url": "https://cib.ac.cn/xwdt/ttxw/202004/t20200402_7267298.html"}
+    ]
+  },
+  {
+    "id": "albolabris",
+    "name": "白唇竹叶青",
+    "aliases": ["白唇竹叶青蛇", "白唇焦尾"],
+    "scientificName": "Trimeresurus albolabris",
+    "risk": "medical",
+    "riskLabel": "医学重要毒蛇",
+    "riskClass": "danger",
+    "venomous": true,
+    "summary": "绿色树栖蝮蛇，唇侧常有浅色线，体侧纵纹可作为比较线索。",
+    "description": "常见于水边植被、林缘和灌丛。与翠青蛇等绿色蛇类容易混淆，应保留多个候选。",
+    "regions": ["云南", "广西", "广东", "海南", "福建", "贵州"],
+    "habitats": ["水边", "林地", "灌丛", "农田"],
+    "colors": ["绿色"],
+    "patterns": ["纯色", "纵纹"],
+    "body": "中等",
+    "size": "约 60～100 厘米",
+    "activeTime": "夜间、晨昏较活跃",
+    "features": ["浅色唇线", "体侧纵线", "尾尖偏红"],
+    "identify": ["身体以绿色为主", "上唇鳞区域常见浅色线", "体侧可能出现浅色或白色纵纹", "尾尖通常带红褐色"],
+    "dangerNote": "具有血循毒。不要试图用棍棒压住或抓取蛇，也不要相信所谓“头型判断法”。",
+    "lookalikes": [
+      {"id": "stejnegeri", "difference": "两者都是绿色蝮蛇，需要结合唇线、体侧线和地区资料比较。"},
+      {"id": "major", "difference": "翠青蛇没有蝮蛇的颊窝，且通常更细长、头部比例不同。"},
+      {"id": "prasinum", "difference": "绿锦蛇为非毒蛇，体形和头部轮廓更修长。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Trimeresurus&species=albolabris"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Trimeresurus%20albolabris"}
+    ]
+  },
+  {
+    "id": "mucrosquamatus",
+    "name": "原矛头蝮",
+    "aliases": ["烙铁头", "龟壳花", "老鼠蛇"],
+    "scientificName": "Protobothrops mucrosquamatus",
+    "risk": "medical",
+    "riskLabel": "医学重要毒蛇",
+    "riskClass": "danger",
+    "venomous": true,
+    "summary": "南方常见的中等体型蝮蛇，背部有深色不规则斑块。",
+    "description": "常在林缘、农田、道路和住宅附近活动。外形可与菜花原矛头蝮及一些无毒蛇混淆。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "福建", "台湾", "浙江", "湖南", "江西"],
+    "habitats": ["林地", "农田", "住宅附近", "道路", "山地"],
+    "colors": ["褐色", "灰色"],
+    "patterns": ["斑点", "菱形斑", "横纹"],
+    "body": "中等",
+    "size": "约 70～120 厘米",
+    "activeTime": "夜间、晨昏较活跃",
+    "features": ["背部不规则深斑", "头背有深色斑", "尾部较细"],
+    "identify": ["体色多为褐色或灰褐色", "背部有一列深色、形状不规则的斑块", "头部较大，头顶常有深色斑纹", "常在地面、石缝或植被边缘活动"],
+    "dangerNote": "属于医学重要毒蛇。被咬伤后不要自行切开、吸吮或紧紧绑扎患肢。",
+    "lookalikes": [
+      {"id": "jerdonii", "difference": "菜花原矛头蝮的体色更偏黄绿、斑驳，分布与生境也有差异。"},
+      {"id": "rufozonatus", "difference": "赤链蛇多为红黑相间，通常没有蝮蛇那样明显的三角形头部和颊窝。"},
+      {"id": "carinata", "difference": "王锦蛇体型更大，黄黑斑驳，但属于非毒蛇。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Protobothrops&species=mucrosquamatus"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Protobothrops%20mucrosquamatus"}
+    ]
+  },
+  {
+    "id": "jerdonii",
+    "name": "菜花原矛头蝮",
+    "aliases": ["菜花烙铁头", "菜花蛇"],
+    "scientificName": "Protobothrops jerdonii",
+    "risk": "medical",
+    "riskLabel": "医学重要毒蛇",
+    "riskClass": "danger",
+    "venomous": true,
+    "summary": "黄绿与黑色斑驳的蝮蛇，常见于山地和林缘环境。",
+    "description": "“菜花蛇”这个俗称在不同地区可能指不同物种，不能把俗称当作鉴定依据。",
+    "regions": ["云南", "四川", "贵州", "西藏"],
+    "habitats": ["山地", "林地", "灌丛", "水边"],
+    "colors": ["黄色", "绿色", "褐色"],
+    "patterns": ["斑点", "横纹", "杂色"],
+    "body": "中等",
+    "size": "约 60～100 厘米",
+    "activeTime": "白天、晨昏均可能活动",
+    "features": ["黄绿黑斑驳", "体侧斑点", "头部呈三角形（不可单凭）"],
+    "identify": ["身体呈黄绿色、草黄色与黑褐色交织", "背部与体侧有较多不规则斑块", "栖居于山地、林缘或灌丛", "与王锦蛇等“菜花蛇”俗称容易混淆"],
+    "dangerNote": "属于医学重要毒蛇。不要靠近拍摄头部特写，也不要尝试移动蛇。",
+    "lookalikes": [
+      {"id": "mucrosquamatus", "difference": "原矛头蝮多为褐灰色，菜花原矛头蝮黄绿色和斑驳感更明显。"},
+      {"id": "carinata", "difference": "王锦蛇常被称为“菜花蛇”，但体型更大且为非毒蛇。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Protobothrops&species=jerdonii"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Protobothrops%20jerdonii"}
+    ]
+  },
+  {
+    "id": "hannah",
+    "name": "眼镜王蛇",
+    "aliases": ["过山风", "大眼镜蛇", "山万蛇"],
+    "scientificName": "Ophiophagus hannah",
+    "risk": "high",
+    "riskLabel": "高医学风险毒蛇",
+    "riskClass": "critical",
+    "venomous": true,
+    "summary": "体型很大的毒蛇，能竖起前身并膨扁颈部，极具危险性。",
+    "description": "以蛇类为主要食物，活动范围大。看到疑似个体时应立即远离，不要尝试拍照靠近。",
+    "regions": ["云南", "广西", "广东", "海南", "福建", "贵州", "四川"],
+    "habitats": ["林地", "灌丛", "水边", "山地"],
+    "colors": ["褐色", "黑色"],
+    "patterns": ["横纹", "杂色"],
+    "body": "粗壮",
+    "size": "可达 3 米以上",
+    "activeTime": "白天较活跃",
+    "features": ["体型很大", "颈部可膨扁", "可竖起前身", "背部横纹"],
+    "identify": ["体型大而粗壮", "受威胁时可将前身竖起并膨扁颈部", "头部和颈部形态与眼镜蛇相似但整体更大", "背部可能呈橄榄、褐色或黑色，并带横纹"],
+    "dangerNote": "高医学风险毒蛇。不要试图拍摄、驱赶或捕捉；保持远距离并尽快离开。",
+    "lookalikes": [
+      {"id": "atra", "difference": "舟山眼镜蛇体型通常更小，颈背常有眼镜状斑纹；眼镜王蛇整体更大且头部形态不同。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Ophiophagus&species=hannah"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Ophiophagus%20hannah"}
+    ]
+  },
+  {
+    "id": "multicinctus",
+    "name": "银环蛇",
+    "aliases": ["白节蛇", "白环蛇", "寸白蛇"],
+    "scientificName": "Bungarus multicinctus",
+    "risk": "high",
+    "riskLabel": "高医学风险毒蛇",
+    "riskClass": "critical",
+    "venomous": true,
+    "summary": "黑白相间的夜行毒蛇，白色环纹通常较窄，医学风险高。",
+    "description": "夜间可能在道路、水边或农田附近出现。咬伤后早期表现可能不明显，不能因疼痛轻而忽视。",
+    "regions": ["云南", "广西", "广东", "海南", "福建", "浙江", "江西", "湖南", "贵州", "台湾"],
+    "habitats": ["水边", "农田", "林地", "道路", "住宅附近"],
+    "colors": ["黑色"],
+    "patterns": ["环纹"],
+    "body": "细长",
+    "size": "约 100～150 厘米",
+    "activeTime": "夜间较活跃",
+    "features": ["黑色与白色环纹", "白色环纹较窄", "夜行", "尾部较细"],
+    "identify": ["身体黑底配白色或浅色环纹", "白色环纹通常较窄且排列规则", "头部与颈部区分不明显", "夜间活动，常见于地面或水边"],
+    "dangerNote": "高医学风险毒蛇。即使咬伤初期不痛或症状轻微，也应立即就医并说明疑似蛇种。",
+    "lookalikes": [
+      {"id": "fasciatus", "difference": "金环蛇的黄色环纹通常更宽，身体更粗壮，尾部更短钝。"},
+      {"id": "rufozonatus", "difference": "赤链蛇以红色和黑色为主，环纹颜色与体型比例不同。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Bungarus&species=multicinctus"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Bungarus%20multicinctus"}
+    ]
+  },
+  {
+    "id": "fasciatus",
+    "name": "金环蛇",
+    "aliases": ["黄环蛇", "金脚带", "铁包金"],
+    "scientificName": "Bungarus fasciatus",
+    "risk": "high",
+    "riskLabel": "高医学风险毒蛇",
+    "riskClass": "critical",
+    "venomous": true,
+    "summary": "黑黄宽环相间的毒蛇，身体较粗壮，尾部相对短钝。",
+    "description": "多在夜间活动。黑黄环纹与银环蛇容易混淆，但环纹宽度和体型有差异。",
+    "regions": ["云南", "广西", "广东", "海南", "福建"],
+    "habitats": ["林地", "水边", "农田", "山地"],
+    "colors": ["黑色", "黄色"],
+    "patterns": ["环纹"],
+    "body": "中等",
+    "size": "约 100～150 厘米",
+    "activeTime": "夜间较活跃",
+    "features": ["黄色宽环纹", "尾部短钝", "夜行", "身体较粗壮"],
+    "identify": ["黑底与黄色宽环相间", "环纹宽度通常比银环蛇更宽", "身体截面较圆，尾部相对短钝", "多在夜间地面活动"],
+    "dangerNote": "高医学风险毒蛇。不要靠近或捕捉，若被咬伤应立即就医。",
+    "lookalikes": [
+      {"id": "multicinctus", "difference": "银环蛇的浅色环纹通常更窄，身体更细长。"},
+      {"id": "rufozonatus", "difference": "赤链蛇的红色环纹更明显，整体体型和行为不同。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Bungarus&species=fasciatus"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Bungarus%20fasciatus"}
+    ]
+  },
+  {
+    "id": "atra",
+    "name": "舟山眼镜蛇",
+    "aliases": ["中华眼镜蛇", "饭铲头", "扁头风"],
+    "scientificName": "Naja atra",
+    "risk": "high",
+    "riskLabel": "高医学风险毒蛇",
+    "riskClass": "critical",
+    "venomous": true,
+    "summary": "受威胁时会膨扁颈部，颈背可能出现眼镜状斑纹。",
+    "description": "常见于农田、林缘和住宅附近。不要为了确认颈背斑纹而靠近刺激蛇。",
+    "regions": ["云南", "广西", "广东", "海南", "福建", "浙江", "江西", "湖南", "贵州", "台湾"],
+    "habitats": ["农田", "林地", "住宅附近", "水边", "灌丛"],
+    "colors": ["黑色", "褐色"],
+    "patterns": ["横纹", "斑点", "杂色"],
+    "body": "中等",
+    "size": "约 100～150 厘米",
+    "activeTime": "白天、晨昏较活跃",
+    "features": ["颈部可膨扁", "颈背眼镜状斑", "可立起前身"],
+    "identify": ["受威胁时可能膨扁颈部并抬起前身", "颈背可能有浅色眼镜状或环状斑", "体色从黑褐到深褐不等", "常在地面活动，也会进入草丛或农田"],
+    "dangerNote": "高医学风险毒蛇。看到颈部膨扁并不需要继续确认，应立即后退并联系专业人员。",
+    "lookalikes": [
+      {"id": "hannah", "difference": "眼镜王蛇体型更大，头部和颈部比例不同，且常以蛇类为食。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Naja&species=atra"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Naja%20atra"}
+    ]
+  },
+  {
+    "id": "major",
+    "name": "翠青蛇",
+    "aliases": ["青蛇", "小青蛇", "青竹标"],
+    "scientificName": "Ptyas major",
+    "taxonomyNote": "曾用名：Cyclophiops major",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "通体翠绿的无毒蛇，常被误认为竹叶青。",
+    "description": "体形较细长，眼大，多在林地和灌丛活动。颜色不能作为唯一判断标准。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "福建", "浙江", "江西", "湖南", "台湾"],
+    "habitats": ["林地", "灌丛", "山地", "农田"],
+    "colors": ["绿色"],
+    "patterns": ["纯色"],
+    "body": "细长",
+    "size": "约 80～120 厘米",
+    "activeTime": "白天较活跃",
+    "features": ["通体绿色", "眼大", "身体修长", "尾部较细"],
+    "identify": ["身体多为均匀翠绿色", "头部相对较小、身体修长", "眼睛较大", "多在白天活动，常出现在植被间"],
+    "dangerNote": "是非毒蛇，但不要在未确认时徒手抓取；绿色蛇类仍可能与其他有毒物种混淆。",
+    "lookalikes": [
+      {"id": "stejnegeri", "difference": "竹叶青类通常头部更宽、身体更粗短，尾尖常偏红；翠青蛇更修长。"},
+      {"id": "yunnanensis", "difference": "云南竹叶青蛇为毒蛇，头部比例和尾部颜色通常不同。"},
+      {"id": "prasinum", "difference": "绿锦蛇也通体偏绿，但体形和分布需要进一步比较。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Ptyas&species=major"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Ptyas%20major"}
+    ]
+  },
+  {
+    "id": "prasinum",
+    "name": "绿锦蛇",
+    "aliases": ["绿蛇", "青竹蛇"],
+    "scientificName": "Gonyosoma prasinum",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "体形修长的绿色无毒蛇，常出现在林地或山地植被中。",
+    "description": "与翠青蛇及竹叶青类外观接近，需要综合头部比例、体型和环境判断。",
+    "regions": ["云南", "西藏"],
+    "habitats": ["林地", "山地", "灌丛"],
+    "colors": ["绿色"],
+    "patterns": ["纯色"],
+    "body": "细长",
+    "size": "约 80～120 厘米",
+    "activeTime": "白天较活跃",
+    "features": ["通体绿色", "身体修长", "尾部较长"],
+    "identify": ["身体多为绿色", "体型修长，尾部比例较长", "常见于山地森林或灌丛", "与竹叶青类的头部和身体比例不同"],
+    "dangerNote": "是非毒蛇。但野外不要徒手接触任何未确认物种，尤其是绿色蛇类。",
+    "lookalikes": [
+      {"id": "major", "difference": "翠青蛇与绿锦蛇都偏绿，需结合眼形、鳞片和体形比例进一步判断。"},
+      {"id": "albolabris", "difference": "白唇竹叶青为毒蛇，唇侧浅色线、头部和颊窝等特征不同。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Gonyosoma&species=prasinum"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Gonyosoma%20prasinum"}
+    ]
+  },
+  {
+    "id": "carinata",
+    "name": "王锦蛇",
+    "aliases": ["菜花蛇", "大王蛇", "臭青公"],
+    "scientificName": "Elaphe carinata",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "体型较大的黄黑斑驳无毒蛇，部分地区俗称“菜花蛇”。",
+    "description": "体型大、鳞片起棱明显，受惊时可能快速摆动并释放气味。俗称容易与毒蛇混淆。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "福建", "浙江", "江西", "湖南", "湖北", "安徽", "台湾"],
+    "habitats": ["农田", "林地", "住宅附近", "灌丛", "山地"],
+    "colors": ["黄色", "黑色", "褐色"],
+    "patterns": ["斑点", "杂色", "横纹"],
+    "body": "粗壮",
+    "size": "可达 2 米以上",
+    "activeTime": "白天较活跃",
+    "features": ["体型很大", "黄黑斑驳", "鳞片起棱"],
+    "identify": ["体型大而粗壮", "身体呈黄色、黑色或褐色斑驳", "鳞片起棱明显，外观较粗糙", "常在农田、林缘和住宅附近活动"],
+    "dangerNote": "是非毒蛇，但体型大、咬合力强，仍应保持距离，不要徒手抓捕。",
+    "lookalikes": [
+      {"id": "jerdonii", "difference": "菜花原矛头蝮是毒蛇，斑纹更细碎，头部和身体比例不同。"},
+      {"id": "taeniura", "difference": "黑眉锦蛇有更明显的眼后黑纹和梯状斑，王锦蛇整体更粗壮、斑驳。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Elaphe&species=carinata"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Elaphe%20carinata"}
+    ]
+  },
+  {
+    "id": "taeniura",
+    "name": "黑眉锦蛇",
+    "aliases": ["黑眉蛇", "家蛇", "秤星蛇"],
+    "scientificName": "Elaphe taeniura",
+    "taxonomyNote": "部分资料使用 Orthriophis taeniurus",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "眼后有明显黑色眉纹的大型无毒蛇，善攀爬。",
+    "description": "常见于农田、林缘和住宅附近。体后段可能呈现梯状或网状斑纹。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "海南", "福建", "浙江", "江西", "湖南", "湖北", "安徽", "台湾"],
+    "habitats": ["林地", "农田", "住宅附近", "水边", "山地"],
+    "colors": ["黄色", "褐色", "灰色"],
+    "patterns": ["横纹", "纵纹", "斑点"],
+    "body": "粗壮",
+    "size": "约 120～200 厘米",
+    "activeTime": "白天、晨昏较活跃",
+    "features": ["眼后黑色眉纹", "体后段梯状斑", "善攀爬"],
+    "identify": ["眼后有一条明显的黑色眉纹", "身体多为黄褐、灰褐或橄榄褐色", "体后段常出现梯状或网状深色斑", "善于攀爬，可能出现在屋顶或树上"],
+    "dangerNote": "是非毒蛇。即使常见于住宅附近，也不要徒手抓取或追赶。",
+    "lookalikes": [
+      {"id": "carinata", "difference": "王锦蛇更粗壮、黄黑斑驳，缺少黑眉锦蛇典型的眼后眉纹和梯状斑。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Elaphe&species=taeniura"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Elaphe%20taeniura"}
+    ]
+  },
+  {
+    "id": "dhumnades",
+    "name": "乌梢蛇",
+    "aliases": ["乌蛇", "黑乌梢", "青蛇"],
+    "scientificName": "Ptyas dhumnades",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "行动迅速的无毒蛇，背部可能有纵纹，常见于农田和林缘。",
+    "description": "体色从橄榄褐到深黑不等。与人接触时通常迅速逃离，不应追打。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "福建", "浙江", "江西", "湖南", "湖北", "安徽", "江苏", "河南", "陕西", "甘肃", "台湾"],
+    "habitats": ["农田", "林地", "水边", "道路", "灌丛"],
+    "colors": ["黑色", "褐色", "绿色"],
+    "patterns": ["纵纹"],
+    "body": "细长",
+    "size": "约 100～160 厘米",
+    "activeTime": "白天较活跃",
+    "features": ["背部纵纹", "行动迅速", "眼大"],
+    "identify": ["身体细长，行动速度快", "体色可能为橄榄褐、灰褐或深黑", "背部或体侧可能有纵纹", "常见于农田、草地和林缘"],
+    "dangerNote": "是非毒蛇。不要追赶或拍打，保持距离让它自行离开。",
+    "lookalikes": [
+      {"id": "major", "difference": "翠青蛇通体更偏翠绿，乌梢蛇通常更深、更偏橄榄褐或黑色。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Ptyas&species=dhumnades"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Ptyas%20dhumnades"}
+    ]
+  },
+  {
+    "id": "rufozonatus",
+    "name": "赤链蛇",
+    "aliases": ["火赤链", "红斑蛇", "红链蛇"],
+    "scientificName": "Lycodon rufozonatus",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "红黑相间的无毒蛇，夜间可能在道路或水边出现。",
+    "description": "红黑横纹明显，容易与环蛇类混淆。需要结合身体粗细、环纹宽度和头部形态判断。",
+    "regions": ["云南", "四川", "贵州", "广西", "广东", "海南", "福建", "浙江", "江西", "湖南", "湖北", "安徽", "江苏", "河南", "陕西", "台湾"],
+    "habitats": ["农田", "水边", "住宅附近", "林地", "道路"],
+    "colors": ["红色", "黑色"],
+    "patterns": ["环纹", "横纹"],
+    "body": "中等",
+    "size": "约 70～120 厘米",
+    "activeTime": "夜间较活跃",
+    "features": ["红色与黑色相间", "鳞片边缘深色", "夜行"],
+    "identify": ["身体以黑色或深褐色为底，带红色横纹", "横纹在体侧可能呈断断续续的斑块", "臀部鳞片边缘颜色深，外观有颗粒感", "多在夜间活动，常见于水边、农田或道路"],
+    "dangerNote": "是常见的非毒蛇，但红黑环纹会让人误以为是有毒环蛇；不要徒手接触。",
+    "lookalikes": [
+      {"id": "multicinctus", "difference": "银环蛇为黑白环纹且医学风险高；赤链蛇以红色为主。"},
+      {"id": "fasciatus", "difference": "金环蛇为黑色与黄色宽环，体形更粗壮。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Lycodon&species=rufozonatus"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Lycodon%20rufozonatus"}
+    ]
+  },
+  {
+    "id": "piscator",
+    "name": "渔游蛇",
+    "aliases": ["渔蛇", "水蛇", "草花蛇"],
+    "scientificName": "Fowlea piscator",
+    "risk": "none",
+    "riskLabel": "非毒蛇",
+    "riskClass": "safe",
+    "venomous": false,
+    "summary": "半水生的无毒蛇，体表可能有棋盘状格纹，常见于水边和农田。",
+    "description": "受惊时容易张口攻击，但属于非毒蛇。水边活动不代表所有“水蛇”都无毒。",
+    "regions": ["云南", "广西", "广东", "海南", "福建", "台湾"],
+    "habitats": ["水边", "农田", "湿地", "灌丛"],
+    "colors": ["褐色", "绿色"],
+    "patterns": ["斑点", "棋盘格", "横纹"],
+    "body": "中等",
+    "size": "约 50～90 厘米",
+    "activeTime": "白天较活跃",
+    "features": ["棋盘状格纹", "半水生", "受惊易咬"],
+    "identify": ["身体多为橄榄褐、黄褐色", "背部或体侧常有棋盘状、方格状斑纹", "常在水田、池塘、沟渠附近活动", "善于游泳，可短时间停留在水中"],
+    "dangerNote": "是非毒蛇，但受惊时可能咬人；不要抓取或用手拨动水边植被。",
+    "lookalikes": [
+      {"id": "rufozonatus", "difference": "赤链蛇为红黑横纹，渔游蛇多为褐黄棋盘格，水生程度更高。"}
+    ],
+    "sources": [
+      {"label": "The Reptile Database", "url": "https://reptile-database.reptarium.cz/species?genus=Fowlea&species=piscator"},
+      {"label": "GBIF 物种检索", "url": "https://www.gbif.org/species/search?q=Fowlea%20piscator"}
+    ]
+  }
+]

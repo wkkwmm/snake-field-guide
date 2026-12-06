@@ -1,0 +1,17 @@
+.tmp-edge-profile/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+sources/
+AGENTS.md
+assets/img/candidates/
+assets/img/candidates-extra/
+assets/img/added-candidates/
+assets/img/image-contact-sheet.jpg
+assets/img/extra-contact-sheet.jpg
+assets/img/ptyas-major-sheet.jpg
+assets/img/added-contact-sheet.jpg
+preview-*.png
+scripts/image_credits.json

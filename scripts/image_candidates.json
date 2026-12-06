@@ -1,0 +1,544 @@
+[
+  {
+    "key": "stejnegeri",
+    "name_cn": "福建竹叶青蛇",
+    "scientific_name": "Trimeresurus stejnegeri",
+    "taxon_id": 30953,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/stejnegeri-1.jpg",
+        "photo_id": 12740614,
+        "license": "CC BY",
+        "attribution": "(c) Chung-Yen, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/9380254",
+        "observed_on": "2017-05-13",
+        "place_guess": "272, 南澳鄉, 台灣, TW"
+      },
+      {
+        "local": "assets/img/candidates/stejnegeri-2.jpg",
+        "photo_id": 12954501,
+        "license": "CC BY",
+        "attribution": "(c) Austin 0201, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/9506253",
+        "observed_on": "2018-01-16",
+        "place_guess": "台灣臺北市"
+      },
+      {
+        "local": "assets/img/candidates/stejnegeri-3.jpg",
+        "photo_id": 340613960,
+        "license": "CC BY",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/193863250",
+        "observed_on": "2023-12-12",
+        "place_guess": "558台灣南投縣鹿谷鄉"
+      }
+    ]
+  },
+  {
+    "key": "yunnanensis",
+    "name_cn": "云南竹叶青蛇",
+    "scientific_name": "Trimeresurus yunnanensis",
+    "taxon_id": 30948,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/yunnanensis-1.jpg",
+        "photo_id": 566050617,
+        "license": "CC BY",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/313451484",
+        "observed_on": "2023-08-22",
+        "place_guess": "224, Doi Pha Hom Pok National Park, Tambon Pong Nam Ron, Amphoe Fang, Chang Wat Chiang Mai 50110, Thailand"
+      },
+      {
+        "local": "assets/img/candidates/yunnanensis-2.jpg",
+        "photo_id": 566050612,
+        "license": "CC BY",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/313451482",
+        "observed_on": "2018-05-20",
+        "place_guess": "Nong I Loeng, Si Than, Phu Kradueng District, Loei 42180, Thailand"
+      },
+      {
+        "local": "assets/img/candidates/yunnanensis-3.jpg",
+        "photo_id": 566050604,
+        "license": "CC BY",
+        "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/313451482",
+        "observed_on": "2018-05-20",
+        "place_guess": "Nong I Loeng, Si Than, Phu Kradueng District, Loei 42180, Thailand"
+      }
+    ]
+  },
+  {
+    "key": "albolabris",
+    "name_cn": "白唇竹叶青",
+    "scientific_name": "Trimeresurus albolabris",
+    "taxon_id": 146506,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/albolabris-1.jpg",
+        "photo_id": 167857403,
+        "license": "CC BY",
+        "attribution": "(c) Marco Chan, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/100560950",
+        "observed_on": "2021-11-06",
+        "place_guess": "Siu Sai Wan"
+      },
+      {
+        "local": "assets/img/candidates/albolabris-2.jpg",
+        "photo_id": 615167150,
+        "license": "CC BY",
+        "attribution": "(c) sucker69420, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/338290700",
+        "observed_on": "2026-01-24",
+        "place_guess": "Đông Hòa, Dĩ An, Binh Duong, Vietnam"
+      },
+      {
+        "local": "assets/img/candidates/albolabris-3.jpg",
+        "photo_id": 615167159,
+        "license": "CC BY",
+        "attribution": "(c) sucker69420, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/338290700",
+        "observed_on": "2026-01-24",
+        "place_guess": "Đông Hòa, Dĩ An, Binh Duong, Vietnam"
+      }
+    ]
+  },
+  {
+    "key": "mucrosquamatus",
+    "name_cn": "原矛头蝮",
+    "scientific_name": "Protobothrops mucrosquamatus",
+    "taxon_id": 30996,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/mucrosquamatus-1.jpg",
+        "photo_id": 589972843,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/325814121",
+        "observed_on": "2025-11-08",
+        "place_guess": "Taiwan"
+      },
+      {
+        "local": "assets/img/candidates/mucrosquamatus-2.jpg",
+        "photo_id": 589972820,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/325814121",
+        "observed_on": "2025-11-08",
+        "place_guess": "Taiwan"
+      },
+      {
+        "local": "assets/img/candidates/mucrosquamatus-3.jpg",
+        "photo_id": 589972838,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/325814121",
+        "observed_on": "2025-11-08",
+        "place_guess": "Taiwan"
+      }
+    ]
+  },
+  {
+    "key": "jerdonii",
+    "name_cn": "菜花原矛头蝮",
+    "scientific_name": "Protobothrops jerdonii",
+    "taxon_id": 30998,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/jerdonii-1.jpg",
+        "photo_id": 362560306,
+        "license": "CC BY",
+        "attribution": "(c) joho tayu, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/205076835",
+        "observed_on": "2024-04-02",
+        "place_guess": "792101"
+      },
+      {
+        "local": "assets/img/candidates/jerdonii-2.jpg",
+        "photo_id": 362560341,
+        "license": "CC BY",
+        "attribution": "(c) joho tayu, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/205076835",
+        "observed_on": "2024-04-02",
+        "place_guess": "792101"
+      },
+      {
+        "local": "assets/img/candidates/jerdonii-3.jpg",
+        "photo_id": 440216258,
+        "license": "CC BY",
+        "attribution": "(c) Eha Tacho, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/246572124",
+        "observed_on": "2024-07-02",
+        "place_guess": "QWW3+VWM, Anini, 792101"
+      }
+    ]
+  },
+  {
+    "key": "hannah",
+    "name_cn": "眼镜王蛇",
+    "scientific_name": "Ophiophagus hannah",
+    "taxon_id": 30472,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/hannah-1.jpg",
+        "photo_id": 752123858,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/409096686",
+        "observed_on": "2026-09-11",
+        "place_guess": "Qiannan Buyei and Miao Autonomous Prefecture, China, 558499"
+      },
+      {
+        "local": "assets/img/candidates/hannah-2.jpg",
+        "photo_id": 752123899,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/409096686",
+        "observed_on": "2026-09-11",
+        "place_guess": "Qiannan Buyei and Miao Autonomous Prefecture, China, 558499"
+      },
+      {
+        "local": "assets/img/candidates/hannah-3.jpg",
+        "photo_id": 752123939,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/409096686",
+        "observed_on": "2026-09-11",
+        "place_guess": "Qiannan Buyei and Miao Autonomous Prefecture, China, 558499"
+      }
+    ]
+  },
+  {
+    "key": "multicinctus",
+    "name_cn": "银环蛇",
+    "scientific_name": "Bungarus multicinctus",
+    "taxon_id": 30442,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/multicinctus-1.jpg",
+        "photo_id": 715994005,
+        "license": "CC BY",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/390793049",
+        "observed_on": "2026-08-11",
+        "place_guess": "721台灣臺南市麻豆區"
+      },
+      {
+        "local": "assets/img/candidates/multicinctus-2.jpg",
+        "photo_id": 715994741,
+        "license": "CC BY",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/390793049",
+        "observed_on": "2026-08-11",
+        "place_guess": "721台灣臺南市麻豆區"
+      },
+      {
+        "local": "assets/img/candidates/multicinctus-3.jpg",
+        "photo_id": 715994957,
+        "license": "CC BY",
+        "attribution": "(c) Yung-Lun Lin, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/390793049",
+        "observed_on": "2026-08-11",
+        "place_guess": "721台灣臺南市麻豆區"
+      }
+    ]
+  },
+  {
+    "key": "fasciatus",
+    "name_cn": "金环蛇",
+    "scientific_name": "Bungarus fasciatus",
+    "taxon_id": 30448,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/fasciatus-1.jpg",
+        "photo_id": 573100257,
+        "license": "CC BY",
+        "attribution": "(c) Ankur Nandi, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/317170137",
+        "observed_on": "2025-09-24",
+        "place_guess": "MQP2+JMC, Silcoorie Grant, Assam 788011, India"
+      },
+      {
+        "local": "assets/img/candidates/fasciatus-2.jpg",
+        "photo_id": 516078854,
+        "license": "CC BY",
+        "attribution": "(c) Ronith Urs, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/287033934",
+        "observed_on": "2025-04-29",
+        "place_guess": "Chapna N.C., Assam, India"
+      },
+      {
+        "local": "assets/img/candidates/fasciatus-3.jpg",
+        "photo_id": 703338270,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/384239786",
+        "observed_on": "2026-07-22",
+        "place_guess": "中国海南省儋州市"
+      }
+    ]
+  },
+  {
+    "key": "atra",
+    "name_cn": "舟山眼镜蛇",
+    "scientific_name": "Naja atra",
+    "taxon_id": 30492,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/atra-1.jpg",
+        "photo_id": 483773860,
+        "license": "CC BY",
+        "attribution": "(c) Yu-Tang, Huang, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/269084622",
+        "observed_on": "2025-04-07",
+        "place_guess": "中正河濱公園, 萬華區, 臺北市, TW"
+      },
+      {
+        "local": "assets/img/candidates/atra-2.jpg",
+        "photo_id": 688803693,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/376711659",
+        "observed_on": "2024-11-08",
+        "place_guess": "Meizhou, Guangdong, CN"
+      },
+      {
+        "local": "assets/img/candidates/atra-3.jpg",
+        "photo_id": 688803792,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/376711659",
+        "observed_on": "2024-11-08",
+        "place_guess": "Meizhou, Guangdong, CN"
+      }
+    ]
+  },
+  {
+    "key": "nigromarginata",
+    "name_cn": "翠青蛇",
+    "scientific_name": "Ptyas nigromarginata",
+    "taxon_id": 146398,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/nigromarginata-1.jpg",
+        "photo_id": 46241040,
+        "license": "CC BY",
+        "attribution": "(c) Rohit Naniwadekar, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/29622982",
+        "observed_on": "2007-08-18",
+        "place_guess": "Cona, Shannan, Arunachal Pradesh 790003"
+      },
+      {
+        "local": "assets/img/candidates/nigromarginata-2.jpg",
+        "photo_id": 302509680,
+        "license": "CC BY",
+        "attribution": "(c) Ronith Urs, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/174146727",
+        "observed_on": "2023-05-28",
+        "place_guess": "East Division, Arunachal Pradesh, India"
+      },
+      {
+        "local": "assets/img/candidates/nigromarginata-3.jpg",
+        "photo_id": 308690509,
+        "license": "CC BY",
+        "attribution": "(c) timai, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/177482564",
+        "observed_on": "2023-07-27",
+        "place_guess": "Dibang Valley"
+      }
+    ]
+  },
+  {
+    "key": "prasinum",
+    "name_cn": "绿锦蛇",
+    "scientific_name": "Gonyosoma prasinum",
+    "taxon_id": 539756,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/prasinum-1.jpg",
+        "photo_id": 319364974,
+        "license": "CC BY",
+        "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/183092158",
+        "observed_on": "2016-04-13",
+        "place_guess": "Manipur, India"
+      }
+    ]
+  },
+  {
+    "key": "carinata",
+    "name_cn": "王锦蛇",
+    "scientific_name": "Elaphe carinata",
+    "taxon_id": 30217,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/carinata-1.jpg",
+        "photo_id": 320751561,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/183817898",
+        "observed_on": "2023-09-18",
+        "place_guess": "637台灣雲林縣東興國小"
+      },
+      {
+        "local": "assets/img/candidates/carinata-2.jpg",
+        "photo_id": 320751436,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/183817898",
+        "observed_on": "2023-09-18",
+        "place_guess": "637台灣雲林縣東興國小"
+      },
+      {
+        "local": "assets/img/candidates/carinata-3.jpg",
+        "photo_id": 320751455,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/183817898",
+        "observed_on": "2023-09-18",
+        "place_guess": "637台灣雲林縣東興國小"
+      }
+    ]
+  },
+  {
+    "key": "taeniura",
+    "name_cn": "黑眉锦蛇",
+    "scientific_name": "Elaphe taeniura",
+    "taxon_id": 558884,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/taeniura-1.jpg",
+        "photo_id": 233494643,
+        "license": "CC BY",
+        "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/136779558",
+        "observed_on": "2022-09-28",
+        "place_guess": "上海世纪公园"
+      },
+      {
+        "local": "assets/img/candidates/taeniura-2.jpg",
+        "photo_id": 233494626,
+        "license": "CC BY",
+        "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/136779558",
+        "observed_on": "2022-09-28",
+        "place_guess": "上海世纪公园"
+      },
+      {
+        "local": "assets/img/candidates/taeniura-3.jpg",
+        "photo_id": 233495365,
+        "license": "CC BY",
+        "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/136779558",
+        "observed_on": "2022-09-28",
+        "place_guess": "上海世纪公园"
+      }
+    ]
+  },
+  {
+    "key": "dhumnades",
+    "name_cn": "乌梢蛇",
+    "scientific_name": "Ptyas dhumnades",
+    "taxon_id": 28872,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/dhumnades-1.jpg",
+        "photo_id": 581224166,
+        "license": "CC BY",
+        "attribution": "(c) 雲一百香果, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/321384501",
+        "observed_on": "2025-10-17",
+        "place_guess": "646台灣雲林縣古坑鄉18之6"
+      },
+      {
+        "local": "assets/img/candidates/dhumnades-2.jpg",
+        "photo_id": 14924066,
+        "license": "CC BY",
+        "attribution": "(c) John Baur, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/10687837",
+        "observed_on": "2011-07-25",
+        "place_guess": "Hsinchu County, Taiwan"
+      },
+      {
+        "local": "assets/img/candidates/dhumnades-3.jpg",
+        "photo_id": 520241957,
+        "license": "CC0",
+        "attribution": "no rights reserved",
+        "observation_url": "https://www.inaturalist.org/observations/289251227",
+        "observed_on": "2025-06-13",
+        "place_guess": "China, 102106"
+      }
+    ]
+  },
+  {
+    "key": "rufozonatus",
+    "name_cn": "赤链蛇",
+    "scientific_name": "Lycodon rufozonatus",
+    "taxon_id": 539936,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/rufozonatus-1.jpg",
+        "photo_id": 663174781,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/363307404",
+        "observed_on": "2026-05-19",
+        "place_guess": "Taiwan"
+      },
+      {
+        "local": "assets/img/candidates/rufozonatus-2.jpg",
+        "photo_id": 663174780,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/363307404",
+        "observed_on": "2026-05-19",
+        "place_guess": "Taiwan"
+      },
+      {
+        "local": "assets/img/candidates/rufozonatus-3.jpg",
+        "photo_id": 663174789,
+        "license": "CC BY",
+        "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/363307404",
+        "observed_on": "2026-05-19",
+        "place_guess": "Taiwan"
+      }
+    ]
+  },
+  {
+    "key": "piscator",
+    "name_cn": "渔游蛇",
+    "scientific_name": "Fowlea piscator",
+    "taxon_id": 966799,
+    "candidates": [
+      {
+        "local": "assets/img/candidates/piscator-1.jpg",
+        "photo_id": 110611626,
+        "license": "CC BY",
+        "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/68329460",
+        "observed_on": "2021-01-19",
+        "place_guess": "Kambipura, Karnataka 560060, India"
+      },
+      {
+        "local": "assets/img/candidates/piscator-2.jpg",
+        "photo_id": 110611634,
+        "license": "CC BY",
+        "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/68329460",
+        "observed_on": "2021-01-19",
+        "place_guess": "Kambipura, Karnataka 560060, India"
+      },
+      {
+        "local": "assets/img/candidates/piscator-3.jpg",
+        "photo_id": 524251025,
+        "license": "CC BY",
+        "attribution": "(c) Oleg Kosterin, some rights reserved (CC BY)",
+        "observation_url": "https://www.inaturalist.org/observations/291378498",
+        "observed_on": "2025-05-22",
+        "place_guess": "India, Kerala, Wayanad District, Thirunelly village environs, the right bank of a small reservoir on the Kalindi River 0.5 km upstream of Nettara Bridge"
+      }
+    ]
+  }
+]
