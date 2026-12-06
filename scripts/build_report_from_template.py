@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from docx import Document
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
 from docx.oxml import OxmlElement
 from docx.text.paragraph import Paragraph
 from docx.shared import Inches, Pt
@@ -31,6 +31,23 @@ def fill_cover_field(paragraph: Paragraph, label: str, value: str) -> None:
         first.text = label + value
     else:
         paragraph.add_run(label + value)
+
+
+def fill_cover_links(paragraph: Paragraph) -> None:
+    """Keep the cover label formatting while fitting both links on two short lines."""
+    if not paragraph.runs:
+        paragraph.add_run("成果链接：")
+    label_run = paragraph.runs[0]
+    for run in paragraph.runs[1:]:
+        run._element.getparent().remove(run._element)
+    label_run.text = "成果链接："
+
+    first = paragraph.add_run(f" 网页：{PAGES_URL}")
+    first.font.size = Pt(10)
+    first.add_break()
+    second = paragraph.add_run(f"       源码：{REPO_URL}")
+    second.font.size = Pt(10)
+    paragraph.paragraph_format.keep_together = True
 
 
 def insert_paragraph_after(paragraph: Paragraph, text: str = "", style: str | None = None) -> Paragraph:
@@ -62,15 +79,22 @@ def fill_section_under_heading(doc: Document, heading_text: str, paragraphs: lis
 
 
 def insert_picture(paragraph: Paragraph, filename: str, caption: str, width_inches: float = 5.7) -> Paragraph:
-    image_p = insert_paragraph_after(paragraph, "", "ReportBody")
+    image_p = insert_paragraph_after(paragraph, "", "Normal")
     image_p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     image_p.paragraph_format.space_before = Pt(6)
     image_p.paragraph_format.space_after = Pt(3)
+    image_p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
+    image_p.paragraph_format.first_line_indent = Inches(0)
+    image_p.paragraph_format.left_indent = Inches(0)
+    image_p.paragraph_format.right_indent = Inches(0)
+    image_p.paragraph_format.keep_with_next = True
     image_p.add_run().add_picture(str(SCREENSHOTS / filename), width=Inches(width_inches))
 
     caption_p = insert_paragraph_after(image_p, caption, "ReportBody")
     caption_p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     caption_p.paragraph_format.space_after = Pt(8)
+    caption_p.paragraph_format.first_line_indent = Inches(0)
+    caption_p.paragraph_format.line_spacing_rule = WD_LINE_SPACING.SINGLE
     for run in caption_p.runs:
         run.font.size = Pt(9)
     return caption_p
@@ -93,12 +117,7 @@ def main() -> None:
     fill_cover_field(doc.paragraphs[10], "学    号：", "  26020100088")
     fill_cover_field(doc.paragraphs[11], "姓    名：", "  吴华聪")
     fill_cover_field(doc.paragraphs[12], "班    级：", "  计算机技术")
-    fill_cover_field(
-        doc.paragraphs[13],
-        "成果链接：",
-        f"  作品链接（GitHub Pages）：{PAGES_URL}\n"
-        f"              源代码仓库（GitHub）：{REPO_URL}",
-    )
+    fill_cover_links(doc.paragraphs[13])
 
     section_1 = [
         "本项目名称为“蛇鉴·中国野外蛇类线索检索站”，作品形式为部署在 GitHub Pages 上的静态交互网页。选题来源于野外遇到蛇时难以快速判断物种、毒性和风险的实际问题。用户通常只能记住地点、颜色、斑纹和发现环境，而直接用一张照片作自动识别又容易产生高风险误判。",
@@ -135,9 +154,7 @@ def main() -> None:
     last_4 = fill_section_under_heading(doc, "四、作品成果展示", section_4)
     fill_section_under_heading(doc, "五、项目总结与学习体会", section_5)
 
-    last_4 = insert_picture(last_4, "home-top.png", "图 1  首页与线索检索界面", 5.7)
-    last_4 = insert_picture(last_4, "species-detail.png", "图 2  物种详情与风险提示", 5.7)
-    last_4 = insert_picture(last_4, "species-compare.png", "图 3  候选物种并排比较", 5.7)
+    insert_picture(last_4, "report-collage.png", "图 1  首页、物种详情、候选比较与安全指南", 5.7)
 
     # The AI collaboration record is submitted separately; the optional supplement is omitted.
     remove_from_heading(doc, "补充材料：AI 协作与迭代改进")
