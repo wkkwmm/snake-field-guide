@@ -4,6 +4,11 @@
 
 本项目是《人工智能基础与应用》课程作品，不提供自动识蛇、医学诊断或急救决策。
 
+## 在线访问
+
+- GitHub Pages：https://wkkwmm.github.io/snake-field-guide/
+- 源代码仓库：https://github.com/wkkwmm/snake-field-guide
+
 ## 核心功能
 
 - 按中文名、别名和学名直接搜索

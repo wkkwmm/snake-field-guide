@@ -180,7 +180,7 @@ def build_title_page(doc: Document) -> None:
         ("学    号", "____________________________"),
         ("姓    名", "____________________________"),
         ("班    级", "____________________________"),
-        ("成果链接", "部署后填写 GitHub Pages 地址"),
+        ("成果链接", "https://wkkwmm.github.io/snake-field-guide/"),
     ]
     table = doc.add_table(rows=len(fields), cols=2)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -386,6 +386,7 @@ def build_report(doc: Document) -> None:
         doc,
         "在线索检索页中，用户可以输入“云南水边，通体绿色，尾巴尖有点红”，系统会自动整理出地点、环境、颜色和尾尖特征，并返回 9 个候选。页面展示匹配标签和吻合度，同时保留多个候选，避免把结果包装成确诊。",
     )
+    add_body(doc, "当前作品已通过 GitHub Pages 部署，访问地址为：https://wkkwmm.github.io/snake-field-guide/。")
     add_heading(doc, "4.2 物种详情", 2)
     add_body(doc, "详情页展示图片、学名、风险等级、体型、活动时间、识别特征、分布、生境、安全提示、相似种和资料来源。")
     add_image(doc, "species-detail.png", "图 3  眼镜王蛇物种详情", 6.1)
