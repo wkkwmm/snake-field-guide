@@ -13,7 +13,10 @@ from docx.shared import Cm, Inches, Pt, RGBColor
 
 ROOT = Path(__file__).resolve().parents[1]
 SCREENSHOTS = ROOT / "docs" / "screenshots"
-OUTPUT = ROOT / "docs" / "蛇鉴实验报告.docx"
+OUTPUTS = [
+    ROOT / "docs" / "蛇鉴实验报告.docx",
+    ROOT / "docs" / "26020100088_吴华聪_蛇鉴实验报告.docx",
+]
 
 GREEN = RGBColor(0x31, 0x5A, 0x3B)
 DARK = RGBColor(0x1D, 0x28, 0x1F)
@@ -177,9 +180,9 @@ def build_title_page(doc: Document) -> None:
 
     fields = [
         ("实验名称", "蛇鉴 · 中国野外蛇类线索检索"),
-        ("学    号", "____________________________"),
-        ("姓    名", "____________________________"),
-        ("班    级", "____________________________"),
+        ("学    号", "26020100088"),
+        ("姓    名", "吴华聪"),
+        ("班    级", "计算机技术"),
         ("成果链接", "https://wkkwmm.github.io/snake-field-guide/"),
     ]
     table = doc.add_table(rows=len(fields), cols=2)
@@ -363,7 +366,7 @@ def build_report(doc: Document) -> None:
             "决定首版采用全国常见与高关注物种，而不是一次收录全国全部蛇类；",
             "判断自动拍照识蛇不适合作为课程作品的核心承诺；",
             "对页面方案、视觉方向和功能取舍进行确认；",
-            "后续继续核对物种资料、部署仓库并完成最终提交。",
+            "核对物种资料、完成仓库部署和最终提交。",
         ],
     )
     add_body(doc, "AI 辅助完成的工作：", bold_prefix="AI 辅助完成的工作：")
@@ -411,7 +414,7 @@ def build_report(doc: Document) -> None:
     doc.add_page_break()
     add_heading(doc, "五、项目总结与学习体会", 1)
     add_heading(doc, "5.1 项目目标完成情况", 2)
-    add_body(doc, "首版完成了名称搜索、多标签筛选、智能描述、候选排序、物种详情、相似种比较、安全指南、资料授权和响应式布局。作品已经具备部署到 GitHub Pages 的条件，但还需填写实际部署链接，并继续核对部分物种资料。")
+    add_body(doc, "首版完成了名称搜索、多标签筛选、智能描述、候选排序、物种详情、相似种比较、安全指南、资料授权和响应式布局。作品已经部署到 GitHub Pages，并通过实际访问验证。")
 
     add_heading(doc, "5.2 项目效果", 2)
     add_body(doc, "项目的主要效果不是“百分之百识别蛇”，而是把一个高风险问题转化为可解释、可比较、带有安全边界的检索流程。对于课程展示来说，用户能够清楚看到数据、算法、界面和 AI 之间的关系。")
@@ -444,45 +447,14 @@ def build_report(doc: Document) -> None:
     add_heading(doc, "5.5 对 AI 能力与局限的认识", 2)
     add_body(doc, "AI 能显著提高需求拆解、代码草稿和资料整理效率，但在物种、毒性和急救等高风险管理问题上，不能把生成内容直接当成事实。本次制作中最重要的学习是：AI 的价值不只是“替人做决定”，还可以帮助人更快地比较方案、暴露问题，并让最终系统的边界更清楚。")
 
-    doc.add_page_break()
-    add_heading(doc, "补充材料：AI 协作与迭代改进", 1)
-    add_body(doc, "关键迭代节点包括：")
-    add_numbered(
-        doc,
-        [
-            "从“拍照识蛇”转向“可解释的标签检索”；",
-            "决定保留离线 AI 描述辅助，但不假装自动判定蛇种；",
-            "将地区信息从“概率”改为“分布提示”；",
-            "从低保真草图收敛到单页检索工作台；",
-            "通过浏览器测试修正自然语言识别和多线索筛选。",
-        ],
-    )
-
-    add_heading(doc, "AI 协作关键节点表", 2)
-    add_table(
-        doc,
-        ["节点", "问题", "AI 输出", "人工取舍", "结果"],
-        [
-            ["需求澄清", "标签、名称、毒性与急救信息混杂", "拆分检索、详情与安全提示", "不做个体化医疗结论", "形成完整范围"],
-            ["AI 取舍", "课程鼓励 AI，但自动识蛇不可靠", "一句话描述转为标签", "保留能力边界", "AI 辅助而非自动判定"],
-            ["地区信息", "希望体现地区差异", "改为分布提示与加权", "不显示虚假概率", "避免误导"],
-            ["界面方案", "新手与熟练用户需求不同", "工作台与向导式两种方案", "采用组合式布局", "兼顾浏览与筛选"],
-            ["评分设计", "单一结果易误导", "分组加权与匹配项", "使用吻合度措辞", "结果可解释"],
-            ["测试修正", "尾尖特征未识别、候选过多", "浏览器烟雾测试", "补充同义词并提高严格度", "关键路径通过"],
-        ],
-        [2.1, 3.7, 4.0, 3.2, 2.7],
-    )
-
-    add_body(doc, "完整的提示词、AI 输出、人工取舍和测试记录见项目目录中的 AI 协作记录文件。提交课程作业时，建议同时导出本次对话的完整记录作为附件。")
-
-
 def main() -> None:
     doc = Document()
     style_document(doc)
     build_title_page(doc)
     build_report(doc)
-    doc.save(OUTPUT)
-    print(f"Saved {OUTPUT}")
+    for output in OUTPUTS:
+        doc.save(output)
+        print(f"Saved {output}")
 
 
 if __name__ == "__main__":
