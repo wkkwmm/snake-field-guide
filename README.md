@@ -8,6 +8,8 @@
 
 - GitHub Pages：https://wkkwmm.github.io/snake-field-guide/
 - 源代码仓库：https://github.com/wkkwmm/snake-field-guide
+- 最终实验报告：[26020100088_吴华聪_人工智能基础与应用_实验报告.docx](docs/26020100088_吴华聪_人工智能基础与应用_实验报告.docx)
+- AI 协作记录：[AI协作记录.docx](docs/AI协作记录.docx)
 
 ## 核心功能
 
